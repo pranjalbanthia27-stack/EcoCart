@@ -1,6 +1,11 @@
 # EcoCart
 
 A browser-based shopping journal for tracking spending and exploring illustrative environmental impact. Built with vanilla HTML, CSS and JavaScript.
+## Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-EcoCart-2E7D32)](https://pranjalbanthia27-stack.github.io/EcoCart/)
+
+[Explore EcoCart Live](https://pranjalbanthia27-stack.github.io/EcoCart/)
 
 ## Run locally
 Open `index.html` in a modern browser, or serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`.
